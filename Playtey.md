@@ -3,4 +3,4 @@ A primeira etapa se chama célula. É um aplicativo com arvores tecnológicas(pa
 Na célula se conhece sobre si e o mundo. Sobre o ambiente. E sobre a natureza e o meio ambiente.
 Na próxima etapa, que é a etapa da ferramentas, como o github, vamos aprender a calcular. Vamos aprender a calcular e a construir. Ter a noção das materias primas. E a moeda de troca vão ser o QI, que a primeiro momento vão ser conquistados com cálculos de pontos , retas, ângulos e algumas imagens geométricas.
 E na próxima etapa que ainda não construímos, é sobre o nosso mapa, e dos nossos ancestrais.
-*entropia é a medida do quanto pode ser misturado
+*entropia é a medida do quanto pode ser misturado e se tornar um.
