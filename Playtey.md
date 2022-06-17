@@ -1,3 +1,5 @@
+O Jogo Base da Playtey
+
 O nosso objetivo é que você se conheça, enxergue o mundo e a natureza, saiba criar, e conheça a sua história, de onde você veio e pra onde vai.
 A primeira etapa se chama célula. É um aplicativo com arvores tecnológicas(parecido com a arvore genealógicas). A cada ambiente, tem sua moeda de troca. O primeiro ambiente se conquista os ramos com entropia. O segundo, que é a civilização, com ideias. No ambiente espacial se conquista com poeiras estrelares. E além disso, que você vê que já é muito rico, aparece outros ambientes passageiros, como, o ambiente dos fungos, e o James Webb.
 Na célula se conhece sobre si e o mundo. Sobre o ambiente. E sobre a natureza e o meio ambiente.
